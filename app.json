@@ -1,0 +1,70 @@
+{
+  "expo": {
+    "name": "HeyNanny Partner",
+    "slug": "heynanny-partner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "heynannypartner",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F0E7D5",
+    "ios": {
+      "bundleIdentifier": "in.heynanny.partner",
+      "supportsTablet": false,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "in.heynanny.partner",
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF3E6",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-web-browser",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F0E7D5",
+          "image": "./assets/images/logo.png",
+          "imageWidth": 180
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "HeyNanny Partner uses your location when you start your journey and check in, so the family sees you're on the way and HeyNanny knows you've arrived."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "HeyNanny Partner uses the front camera for a selfie when you check in and check out.",
+          "photosPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      }
+    }
+  }
+}
